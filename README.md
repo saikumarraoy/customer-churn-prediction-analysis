@@ -146,9 +146,7 @@ jupyter notebook notebooks/churn_analysis.ipynb
 ## 👤 Author
 
 **Yennamaneni Sai Kumar**  
-B.Tech Data Science | Anurag University, 2025  
-📧 Sairao3666@gmail.com
+B.Tech Data Science | Anurag University
 
 ---
 
-*This project was built as part of my data analytics portfolio for the Google Data Analytics Apprenticeship application.*
